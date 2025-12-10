@@ -1,0 +1,42 @@
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 日志文件
+logs/
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+/tmp/
+
+# 敏感信息
+cookies.json
+*.session
+
+# 二进制文件
+xiaohongshu-mcp-darwin-arm64/
+*.exe
+*.bin
+
+# 二维码图片
+*_qrcode.png
+login-qrcode.png
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
